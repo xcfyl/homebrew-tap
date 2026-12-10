@@ -1,27 +1,27 @@
 class Cobo < Formula
   desc "Local-first personal & software engineering AI agent with a zero-flicker pure-Go TUI"
   homepage "https://github.com/xcfyl/cobo"
-  version "0.1.0"
+  version "0.1.1"
 
   on_macos do
     on_arm do
-      url "https://github.com/xcfyl/cobo/releases/download/v0.1.0/cobo_0.1.0_darwin_arm64.tar.gz"
-      sha256 "e157a352371d88300beb99b8de76b451287fb325cb133105cb23e491103e8ea8"
+      url "https://github.com/xcfyl/cobo/releases/download/v0.1.1/cobo_0.1.1_darwin_arm64.tar.gz"
+      sha256 "b723b46a14a025afffa0b6a74c8f904d9795e077b0601d27823b6c14b95ed1e6"
     end
     on_intel do
-      url "https://github.com/xcfyl/cobo/releases/download/v0.1.0/cobo_0.1.0_darwin_amd64.tar.gz"
-      sha256 "1cf75958d520be8bb6c7d89894d9fb69abf92343f65f1af5ce3fd1fc04b927ec"
+      url "https://github.com/xcfyl/cobo/releases/download/v0.1.1/cobo_0.1.1_darwin_amd64.tar.gz"
+      sha256 "7dbd9770788833618e638a140ef62c698372106781812064042f7386f2fdddfd"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/xcfyl/cobo/releases/download/v0.1.0/cobo_0.1.0_linux_arm64.tar.gz"
-      sha256 "6988d274f21d0c41a5295732e69c8551c13deaa233cf09a64bef546d52169bbc"
+      url "https://github.com/xcfyl/cobo/releases/download/v0.1.1/cobo_0.1.1_linux_arm64.tar.gz"
+      sha256 "225d7eceaf7f787bb1d9d16d7d14d76d5f0c2441acd1af7342339232400af1e5"
     end
     on_intel do
-      url "https://github.com/xcfyl/cobo/releases/download/v0.1.0/cobo_0.1.0_linux_amd64.tar.gz"
-      sha256 "7bedc8f8dcdbad4d1ab8d602c803cdba756b2b0a5fc0fd966cdec74b8cceda46"
+      url "https://github.com/xcfyl/cobo/releases/download/v0.1.1/cobo_0.1.1_linux_amd64.tar.gz"
+      sha256 "b96c8b84bb3073eda7a5d9aefa3b30eb37abc8a9a756aa2e138ecd7db00bb5cd"
     end
   end
 
@@ -32,6 +32,7 @@ class Cobo < Formula
   service do
     run [opt_bin/"cobod"]
     keep_alive true
+    environment_variables PATH: std_service_path_env
     log_path var/"log/cobod.log"
     error_log_path var/"log/cobod.log"
   end
